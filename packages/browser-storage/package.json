@@ -35,8 +35,8 @@
   "devDependencies": {
     "@cubist-labs/cubesigner-sdk": "^0.4.179-0",
     "@cubist-labs/cubesigner-sdk-fs-storage": "^0.4.179-0",
-    "@playwright/test": "^1.44.1",
-    "esbuild": "^0.23.0",
+    "@playwright/test": "^1.59.1",
+    "esbuild": "^0.27.7",
     "http-server": "^14.1.1"
   }
 }
