@@ -29,7 +29,7 @@
   },
   "devDependencies": {
     "@solana/web3.js": "^1.95.3",
-    "@mysten/sui": "^1.21.1"
+    "@mysten/sui": "^1.45.2"
   },
   "directories": {
     "test": "test"
