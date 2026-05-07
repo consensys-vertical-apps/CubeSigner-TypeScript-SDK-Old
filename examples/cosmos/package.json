@@ -12,9 +12,9 @@
     "start": "node ./dist/index.js"
   },
   "dependencies": {
-    "@cosmjs/amino": "^0.32.4",
-    "@cosmjs/proto-signing": "^0.32.4",
-    "@cosmjs/stargate": "^0.32.4",
+    "@cosmjs/amino": "^0.39.0",
+    "@cosmjs/proto-signing": "^0.39.0",
+    "@cosmjs/stargate": "^0.39.0",
     "@cubist-labs/cubesigner-sdk": "../../packages/sdk",
     "@cubist-labs/cubesigner-sdk-fs-storage": "../../packages/fs-storage"
   },
