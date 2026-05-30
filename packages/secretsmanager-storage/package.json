@@ -31,7 +31,7 @@
     "test": "test"
   },
   "dependencies": {
-    "@aws-sdk/client-secrets-manager": "^3.682.0"
+    "@aws-sdk/client-secrets-manager": "^3.1057.0"
   },
   "devDependencies": {
     "aws-sdk-client-mock": "^4.1.0"
