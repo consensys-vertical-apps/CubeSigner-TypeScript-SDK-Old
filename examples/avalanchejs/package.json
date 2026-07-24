@@ -15,7 +15,7 @@
     "@avalabs/avalanchejs": "^4.0.5",
     "@cubist-labs/cubesigner-sdk": "../../packages/sdk",
     "@cubist-labs/cubesigner-sdk-fs-storage": "../../packages/fs-storage",
-    "ethers": "^6.13.1"
+    "ethers": "^6.17.0"
   },
   "devDependencies": {
     "@types/node": "^20.10.7",
